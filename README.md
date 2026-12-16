@@ -1,35 +1,42 @@
-# Hi, I'm Kyllian 👋
+# Hi, I'm Kyllian
 
-**Junior Full Stack Developer** based in Waterloo, Belgium 🇧🇪
-Bachelor in Computer Science (HEH Mons) · Bridging year for a Master at ULB · Founder of [Kleos Sphère](https://kleos-sphere.com)
+I'm a junior full stack developer based in Waterloo, Belgium. I finished my bachelor's in computer science at HEH in Mons in 2026, and I'm now in the bridging year towards a master's at ULB.
 
-I turn client needs into clear features and ship maintainable code, from the first meeting to production.
-Currently **looking for a junior full stack developer position in Belgium**.
+I like the whole path of a feature: understanding what the client actually needs, designing an interface people can use, and shipping code that the next developer can maintain. During my internship at Rush Labs I worked in a startup team of six on web and mobile apps, and I also run my own small web business, Kleos Sphère.
 
-## 🛠️ Tech stack
+I'm looking for a junior full stack developer position in Belgium.
 
-**Backend** · Java, Spring Boot, NestJS, tRPC, REST, Prisma, PostgreSQL
-**Frontend** · TypeScript, React, Next.js, Tailwind CSS, TanStack Query
-**Mobile** · React Native, Expo
-**DevOps** · Docker, GitHub Actions, CI/CD, Kubernetes basics
+## Education
 
-## 🚀 Featured projects
+- **Master in Computer Science, bridging year**, Université libre de Bruxelles (2026 to present)
+- **Bachelor in Computer Science**, Haute École en Hainaut, Mons (2023 to 2026), Telecommunications and Networks, Software Development option
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [SpringLuck](https://github.com/TaRRoSerZ/SpringLuck) | Online casino backend, hexagonal architecture, OAuth2 auth and payments (team project) | Java 21, Spring Boot, PostgreSQL, Keycloak, Stripe, Docker |
-| [SpringLuckFront](https://github.com/TaRRoSerZ/SpringLuckFront) | Front end of SpringLuck | React, TypeScript, Vite |
-| [Daily Report App](https://github.com/TaRRoSerZ/Daily-Report-App) | Logs daily internship tasks and generates a weekly Markdown report | NestJS, Next.js, Prisma, PostgreSQL, Docker |
-| [Kleos Sphère](https://kleos-sphere.com) | Website of my freelance business, live in production | Next.js, TypeScript, Tailwind CSS |
-| 🌱 Le Potager des Coquelicots *(in progress)* | Full project for an organic farm, starting with a real needs analysis | Coming soon |
+## Stack
 
-## 💼 Experience
+**Backend**
 
-- **Full Stack Developer intern, Rush Labs** (Feb–May 2026): web app for *Plaisirs d'Hiver* (Brussels Major Events) and *BeautyMatch*, a React Native social app, in a team of 5–6 devs.
-- **Founder, Kleos Sphère** (2025–now): websites for small businesses, from sales to deployment.
+[![Backend](https://skillicons.dev/icons?i=java,spring,nestjs,nodejs,php)](https://skillicons.dev)
 
-## 📫 Contact
+Also tRPC, REST APIs and JPA/JDBC.
 
-[LinkedIn](https://linkedin.com/in/kyllian-evrard) · [kleos-sphere.com](https://kleos-sphere.com)
+**Frontend and mobile**
 
-🇫🇷 Native · 🇬🇧 B2 · 🇳🇱 Basic
+[![Frontend](https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css)](https://skillicons.dev)
+
+Also React Native with Expo, and TanStack Query.
+
+**Databases**
+
+[![Databases](https://skillicons.dev/icons?i=postgres,mysql,prisma)](https://skillicons.dev)
+
+**DevOps and tools**
+
+[![Tools](https://skillicons.dev/icons?i=docker,kubernetes,githubactions,git,pnpm,bun)](https://skillicons.dev)
+
+## Languages
+
+French (native), English (B2), Dutch (basic).
+
+## Contact
+
+You can reach me on [LinkedIn](https://linkedin.com/in/kyllian-evrard).
